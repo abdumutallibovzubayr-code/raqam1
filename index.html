@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURELIUS | Premium Erkaklar Kiyim-Kechak Do‘koni</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Yuqori aksiya paneli -->
+  <div class="top-banner">
+    <p>O‘ZBEKISTON BO‘YLAB 500 000 SO‘MDAN YUQORI XARIDLAR UCHUN BEPUL YETKAZIB BERISH • YANGI KOLLEKSIYA 2026</p>
+  </div>
+
+  <!-- Navigatsiya menyusi -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyuni ochish">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="#home" class="brand-logo" id="logoLink">
+        <span class="gold-accent">A</span>URELIUS
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link" data-filter="all">Katalog</a>
+        <a href="#bestsellers" class="nav-link">Eng ko‘p sotilganlar</a>
+        <a href="#discounts" class="nav-link">Chegirmalar & Yangiliklar</a>
+        <a href="#footer" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Mahsulot qidirish..." autocomplete="off">
+          <button id="searchClearBtn" class="search-clear" title="Tozalash">&times;</button>
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </div>
+
+        <button class="icon-btn" id="openWishlistBtn" title="Sevimlilar ro‘yxati">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge" id="wishlistBadge">0</span>
+        </button>
+
+        <button class="icon-btn" id="openCartBtn" title="Savatcha">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Bosh sahifa (Hero Section) -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-subtitle">HAQIQIY ERKAKLAR USLUBI • LIMITED EDITION</span>
+      <h1 class="hero-title">Mukammallik Har Bir <span class="gold-text">Detalda</span> Mujassam</h1>
+      <p class="hero-desc">
+        Klassik kostyumlardan tortib zamonaviy kundalik kiyimlar, eksklyuziv soatlar va parfyumeriyagacha — o‘z maqomingizga mos obrazni yarating.
+      </p>
+      <div class="hero-buttons">
+        <a href="#catalog" class="btn btn-gold">Kolleksiyani Ko‘rish</a>
+        <a href="#discounts" class="btn btn-outline">Chegirmalar (30% gacha)</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">16+</span>
+          <span class="stat-label">Premium Kategoriya</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Original Sifat</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Tezkor Yetkazish</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eng ko'p sotiladigan mahsulotlar bo'limi -->
+  <section class="section dark-alt" id="bestsellers">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MIJOZLAR TANLOVI</span>
+          <h2 class="section-title">Eng Ko‘p Sotiladigan Mahsulotlar</h2>
+        </div>
+        <a href="#catalog" class="view-all-link">Barchasini ko‘rish &rarr;</a>
+      </div>
+      <div class="products-grid" id="bestsellersGrid"></div>
+    </div>
+  </section>
+
+  <!-- Chegirmalar va yangi mahsulotlar bo'limi -->
+  <section class="section" id="discounts">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MAXSUS TAKLIFLAR & YANGI KELGANLAR</span>
+          <h2 class="section-title">Chegirmalar va Yangi Mahsulotlar</h2>
+        </div>
+        <div class="promo-tabs">
+          <button class="promo-tab active" data-promo="all">Barchasi</button>
+          <button class="promo-tab" data-promo="discount">Chegirmadagilar</button>
+          <button class="promo-tab" data-promo="new">Yangi kolleksiya</button>
+        </div>
+      </div>
+      <div class="products-grid" id="promoGrid"></div>
+    </div>
+  </section>
+
+  <!-- Asosiy Katalog, Kategoriya filtri va Saralash -->
+  <section class="section catalog-section" id="catalog">
+    <div class="container">
+      <div class="section-header catalog-header">
+        <div>
+          <span class="section-tag">TO‘LIQ ASSORTIMENT</span>
+          <h2 class="section-title">Erkaklar Katalogi</h2>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="results-count" id="resultsCount">Jami: 32 ta mahsulot</div>
+          <div class="sort-wrapper">
+            <label for="sortSelect">Saralash:</label>
+            <select id="sortSelect" class="custom-select">
+              <option value="default">Standart tartib</option>
+              <option value="price-asc">Narx: Arzondan qimmatga</option>
+              <option value="price-desc">Narx: Qimmatdan arzonga</option>
+              <option value="name-asc">Nomi: A - Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- 16 ta kategoriya tugmalari -->
+      <div class="categories-wrapper">
+        <div class="categories-list" id="categoryButtons"></div>
+      </div>
+
+      <!-- Mahsulotlar setkasi -->
+      <div class="products-grid" id="catalogGrid"></div>
+
+      <!-- Bo'sh natija xabari -->
+      <div class="empty-state hidden" id="emptyState">
+        <div class="empty-icon">🔍</div>
+        <h3>Hech qanday mahsulot topilmadi</h3>
+        <p>Qidiruv so‘zini o‘zgartirib ko‘ring yoki barcha kategoriyalarni tanlang.</p>
+        <button class="btn btn-gold" id="resetFiltersBtn">Filtrlarni tozalash</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mahsulot Batafsil Sahifasi (Modal) -->
+  <div class="modal-backdrop" id="productModalBackdrop">
+    <div class="modal product-modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeProductModal" aria-label="Yopish">&times;</button>
+      <div class="product-detail-layout" id="productDetailContent"></div>
+    </div>
+  </div>
+
+  <!-- Savatcha Yon Paneli (Drawer) -->
+  <div class="drawer-backdrop" id="cartBackdrop">
+    <aside class="drawer" id="cartDrawer">
+      <div class="drawer-header">
+        <h3>Savatchangiz (<span id="drawerCartCount">0</span>)</h3>
+        <button class="modal-close" id="closeCartBtn">&times;</button>
+      </div>
+      <div class="drawer-body" id="cartItemsContainer"></div>
+      <div class="drawer-footer" id="cartFooter">
+        <div class="summary-row">
+          <span>Yetkazib berish:</span>
+          <span id="shippingCostText" class="gold-text">Bepul</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Umumiy summa:</span>
+          <span id="cartTotalAmount">0 so‘m</span>
+        </div>
+        <button class="btn btn-gold btn-full" id="proceedCheckoutBtn">Buyurtma berish</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Sevimlilar Yon Paneli (Wishlist Drawer) -->
+  <div class="drawer-backdrop" id="wishlistBackdrop">
+    <aside class="drawer" id="wishlistDrawer">
+      <div class="drawer-header">
+        <h3>Sevimlilar ro‘yxati (<span id="drawerWishlistCount">0</span>)</h3>
+        <button class="modal-close" id="closeWishlistBtn">&times;</button>
+      </div>
+      <div class="drawer-body" id="wishlistItemsContainer"></div>
+    </aside>
+  </div>
+
+  <!-- Buyurtma berish (Checkout Modal) -->
+  <div class="modal-backdrop" id="checkoutModalBackdrop">
+    <div class="modal checkout-modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeCheckoutModal">&times;</button>
+      <div class="checkout-container" id="checkoutContainer">
+        <div class="checkout-form-side">
+          <span class="section-tag">XAVFSIZ TO‘LOV VA YETKAZISH</span>
+          <h2>Buyurtmani Rasmiylashtirish</h2>
+          <form id="checkoutForm">
+            <div class="form-group">
+              <label for="custName">Ism va familiyangiz *</label>
+              <input type="text" id="custName" required placeholder="Masalan: Sardor Karimov">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="custPhone">Telefon raqamingiz *</label>
+                <input type="tel" id="custPhone" required placeholder="+998 90 123 45 67">
+              </div>
+              <div class="form-group">
+                <label for="custCity">Shahar / Viloyat *</label>
+                <select id="custCity" required>
+                  <option value="Toshkent">Toshkent shahri</option>
+                  <option value="Samarqand">Samarqand</option>
+                  <option value="Buxoro">Buxoro</option>
+                  <option value="Andijon">Andijon</option>
+                  <option value="Farg‘ona">Farg‘ona</option>
+                  <option value="Namangan">Namangan</option>
+                  <option value="Xorazm">Xorazm</option>
+                  <option value="Qashqadaryo">Qashqadaryo</option>
+                  <option value="Navoiy">Navoiy</option>
+                  <option value="Boshqa">Boshqa hudud</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="custAddress">To‘liq yetkazib berish manzili *</label>
+              <input type="text" id="custAddress" required placeholder="Tuman, ko‘cha nomi, uy va xonadon raqami">
+            </div>
+            <div class="form-group">
+              <label>To‘lov usulini tanlang *</label>
+              <div class="payment-options">
+                <label class="payment-card">
+                  <input type="radio" name="paymentMethod" value="Naqd pul (Qabul qilganda)" checked>
+                  <span>Naqd pul</span>
+                </label>
+                <label class="payment-card">
+                  <input type="radio" name="paymentMethod" value="Payme / Click">
+                  <span>Payme / Click</span>
+                </label>
+                <label class="payment-card">
+                  <input type="radio" name="paymentMethod" value="Uzcard / Humo">
+                  <span>Uzcard / Humo</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="custNote">Qo‘shimcha izoh (ixtiyoriy)</label>
+              <textarea id="custNote" rows="2" placeholder="Kuryer uchun eslatma..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-full">Buyurtmani Tasdiqlash</button>
+          </form>
+        </div>
+
+        <div class="checkout-summary-side">
+          <h3>Buyurtma tarkibi</h3>
+          <div class="checkout-items-list" id="checkoutItemsList"></div>
+          <div class="checkout-totals">
+            <div class="summary-row">
+              <span>Mahsulotlar:</span>
+              <span id="checkoutSubtotal">0 so‘m</span>
+            </div>
+            <div class="summary-row">
+              <span>Yetkazib berish:</span>
+              <span id="checkoutShipping">Bepul</span>
+            </div>
+            <div class="summary-row total-row">
+              <span>Jami to‘lov:</span>
+              <span id="checkoutGrandTotal" class="gold-text">0 so‘m</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Buyurtma muvaffaqiyatli yakunlandi oynasi -->
+      <div class="order-success hidden" id="orderSuccessView">
+        <div class="success-checkmark">✓</div>
+        <h2>Buyurtmangiz Qabul Qilindi!</h2>
+        <p id="orderSuccessDetails"></p>
+        <button class="btn btn-gold" id="continueShoppingBtn">Xaridni davom ettirish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast xabarnoma -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo"><span class="gold-accent">A</span>URELIUS</a>
+        <p>Zamonaviy va didli erkaklar uchun yaratilgan eksklyuziv kiyim-kechak hamda aksessuarlar internet-do‘koni.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Ommabop Kategoriyalar</h4>
+        <ul>
+          <li><a href="#catalog" data-cat-jump="Klassik kostyumlar">Klassik kostyumlar</a></li>
+          <li><a href="#catalog" data-cat-jump="Soatlar">Premium soatlar</a></li>
+          <li><a href="#catalog" data-cat-jump="Oyoq kiyimlari (Shoes)">Charm oyoq kiyimlar</a></li>
+          <li><a href="#catalog" data-cat-jump="Atirlar va parfyumeriya">Erkaklar parfyumeriyasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Mijozlar Uchun</h4>
+        <ul>
+          <li><a href="#bestsellers">Eng ko‘p sotilganlar</a></li>
+          <li><a href="#discounts">Chegirmalar va aksiyalar</a></li>
+          <li><a href="#catalog">O‘lchamlar jadvali (S–XXL)</a></li>
+          <li><a href="#home">Yetkazib berish shartlari</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Bog‘lanish</h4>
+        <ul>
+          <li>Toshkent sh., Amir Temur shoh ko‘chasi, 108</li>
+          <li>Telefon: +998 (71) 200-88-99</li>
+          <li>Ish vaqti: Har kuni 09:00 – 22:00</li>
+          <li>Email: info@aurelius-men.uz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AURELIUS MEN. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
